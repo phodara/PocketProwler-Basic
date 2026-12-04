@@ -1,0 +1,24 @@
+Copyright (c) 2026 Paul Hodara. All rights reserved.
+
+This notice covers the files in this repository marked
+"Copyright (c) 2026 Paul Hodara. All rights reserved." and the PocketProwler
+firmware built from them.
+
+They are proprietary. You may not copy, modify, distribute, sublicense, sell,
+or reverse engineer them, in whole or in part, without written permission
+from Paul Hodara.
+
+THEY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THEIR USE.
+
+Third-party components
+
+This notice does not cover third-party code or data used by PocketProwler.
+Each remains under its own license:
+
+- Arduino-ESP32 core: LGPL-2.1-or-later
+- ESP-IDF libraries included with the Arduino core: Apache-2.0 and others
+- NimBLE-Arduino: Apache-2.0
+- LovyanGFX: BSD-2-Clause and MIT (see its license.txt)
